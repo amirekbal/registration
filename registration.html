@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <style>
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin:auto;
+            padding-bottom: 0%;
+
+        }
+        header {
+            width: 10px;
+            margin: 50px;
+            background-color: rgb(217, 19, 72);
+            color: blueviolet(204, 76, 44);
+            padding:5px 200px;
+            text-align: center;
+            border-top-color: rgba(38, 176, 171, 0.659);
+            border-radius: 10px ;
+        }
+        main{
+            padding: 2cm;
+        }
+        form{
+            width: 500px;
+            margin: 50px;
+            background-color: aquamarine;
+            padding: 20px;
+            border:rgb(181, 72, 72)
+            border-radius: 20px;
+            box-shadow: brown(212, 240, 57);
+         }
+    </style>
+</head>
+<body>
+    <header>
+
+        <h1>Registration Form</h1></header>
+        <form action="/submit-form"method="POST">
+        <lebel for="name">Full name:-</lebel><br>
+        <input type="text" id=" full name:-" name="required"<br><br><br>
+        <lebel for="email">Email:-</lebel><br>
+        <input type="text" id="Email:-" name="email"required"<br><br><br>
+        <lebel for="phone number">Phone no:-</lebel><br>
+        <input type="tel" id="Phone no:-" name="required"><br><br>
+        <lebel for="Gender">Gender:-</lebel>
+        <select id="Gender" name="gender">
+             <option value="Male">Male</option>
+             <option value="female">female</option>
+             <option value="other">other</option>
+        </select><br><br>
+        <lebel for="Country">Country:-</lebel>
+        <select id="country"name="country">
+              <option value="Nepal">Nepal</option>
+              <option value="Srilanka">Srilanka</option>
+              <option value="Afganistan">Afganistan</option>
+              <option value="Iran">Iran</option>
+              <option value="Dubai">Dubai</option>
+              <option value="China">China</option>
+              <option value="India">India</option>
+              <option value="South koria">South koria</option>
+        </select><br><br>
+        <lebel for="State">State:-</lebel>
+        <select id="State"name="State">
+              <option value="Kerala">Kerala</option>
+              <option value="Jharkhand">Jharkhand</option>
+              <option value="Himachal Pradesh">Himachal Pradesh</option>
+              <option value="Rajasthan">Rajasthan</option>
+              <option value="Rajasthan">Rajasthan</option>
+              <option value="Bihar">Bihar</option>
+              <option value="Punjab">Punjab</option>
+              <option value="Haryana">Haryana</option>
+
+        </select><br><br>
+        <lebel for="Distric">Distric:-</lebel>
+        <select id="Distric"name="Distric">
+            <option value="Hajipur">Hajipur</option>
+            <option value="Chhapra">Chhapra</option>
+            <option value="Motihari">Motihari</option>
+            <option value="Buxer">Buxer</option>
+            <option value="Siwan">Siwan</option>
+            <option value="Gopalgang">Gopalgang</option>
+            <option value="Sonpur">Sonpur</option>
+    </main>
+</body>
+</html>
